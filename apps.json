@@ -131,17 +131,17 @@
     "repo": "storytold/pdfcraft",
     "sources": {
       "aarch64-linux": {
-        "hash": "sha256-6LbEj+nSZR21qjF9cykgZ7TwXuxOImF3PoFOLKWTq+Y=",
-        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-aarch64.tar.gz"
+        "hash": "sha256-BMYQWVTC2G+aAZDPzcL6VKuqZQs3UpaSV696oUjWUKI=",
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.tar.gz"
       },
       "x86_64-linux": {
-        "hash": "sha256-Tt49vJZct8elE5KoOM7wVR8XN7HYpLkY5tG72IN05Lw=",
-        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-x86_64.tar.gz"
+        "hash": "sha256-y6K59CU47YCL0H46T1JtfrvXOj9pWwtdSSMu78jNlDU=",
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.tar.gz"
       }
     },
-    "tag": "v0.23.0",
+    "tag": "v0.23.1",
     "title": "PdfCraft",
-    "version": "0.23.0"
+    "version": "0.23.1"
   },
   "photocraft": {
     "description": "Photoshop-style image editor",
@@ -185,17 +185,17 @@
     "repo": "storytold/vectorcraft",
     "sources": {
       "aarch64-linux": {
-        "hash": "sha256-S5c1SJeJ0zbBykNEaJ60odSj8Lbo23+MBlnCTRBlNFU=",
-        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-aarch64.tar.gz"
+        "hash": "sha256-GPXWUz+hQbwY66abcAWpym41NeFPFEab1CcTF9GBQAA=",
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.tar.gz"
       },
       "x86_64-linux": {
-        "hash": "sha256-oJBRQlL94UVJWsb8Zdb/ExHWmJmOV7pDTV0IlsPR+/o=",
-        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-x86_64.tar.gz"
+        "hash": "sha256-y2SHE4Kak7ogUhEGA9npbx9hBBw54hxVXjwYtg7+LfQ=",
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.tar.gz"
       }
     },
-    "tag": "v0.24.1",
+    "tag": "v0.25.1",
     "title": "VectorCraft",
-    "version": "0.24.1"
+    "version": "0.25.1"
   },
   "wordcraft": {
     "description": "Word-style word processor",
