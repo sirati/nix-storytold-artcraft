@@ -185,17 +185,17 @@
     "repo": "storytold/vectorcraft",
     "sources": {
       "aarch64-linux": {
-        "hash": "sha256-GPXWUz+hQbwY66abcAWpym41NeFPFEab1CcTF9GBQAA=",
-        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.tar.gz"
+        "hash": "sha256-Kr2y6WiEs6D/IXFqZSVEuV4rFO9t/4tucmtHWsP7PCo=",
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.tar.gz"
       },
       "x86_64-linux": {
-        "hash": "sha256-y2SHE4Kak7ogUhEGA9npbx9hBBw54hxVXjwYtg7+LfQ=",
-        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.tar.gz"
+        "hash": "sha256-QdYHl5vb4BL4zWAeojdiEjAmpNsO1EcarugtEUYzEDc=",
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.tar.gz"
       }
     },
-    "tag": "v0.25.1",
+    "tag": "v0.25.2",
     "title": "VectorCraft",
-    "version": "0.25.1"
+    "version": "0.25.2"
   },
   "wordcraft": {
     "description": "Word-style word processor",
