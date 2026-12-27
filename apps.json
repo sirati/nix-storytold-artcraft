@@ -23,17 +23,17 @@
     "repo": "storytold/deckcraft",
     "sources": {
       "aarch64-linux": {
-        "hash": "sha256-8KZslkkEhNmc3NHCB57jeFUeRRcfEuHlS+s7g4e4/qQ=",
-        "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.tar.gz"
+        "hash": "sha256-PdI/nkShqi5Fl22BrX47LvPOGv9vemmE7hAdKt9mirU=",
+        "url": "https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-linux-aarch64.tar.gz"
       },
       "x86_64-linux": {
-        "hash": "sha256-O6J2y5lLWYqiDfw9MqqjmgJd7qxZrquixVwSCwfZIMg=",
-        "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.tar.gz"
+        "hash": "sha256-0qFoeJLWFKoi5ye5uQ1FnOVj/CcJx6P0dGLPcOFkpl4=",
+        "url": "https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-linux-x86_64.tar.gz"
       }
     },
-    "tag": "v0.20.0",
+    "tag": "v0.21.0",
     "title": "DeckCraft",
-    "version": "0.20.0"
+    "version": "0.21.0"
   },
   "designcraft": {
     "description": "InDesign-style page layout and publishing",
